@@ -1,0 +1,11 @@
+# Sensitive files
+auth.json
+OpenAI_OA.txt
+*.bak
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
